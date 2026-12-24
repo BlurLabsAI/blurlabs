@@ -22,16 +22,16 @@ RAM 2 outperforms RAM on all imaging tasks, and per task, performs better than o
 
 | Version   | Class                  | Parameters | Paper / results                                                                                            | Weights                                             | License |
 |-----------|------------------------|---|------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|---|
-| **RAM 2** | `blurlabs.models.RAM2` | 359M | [blog post](https://www.blurlabs.ai/ram2/)                                                                                          | [Hugging Face](https://huggingface.co/blurlabs/ram2) | [GPL-3.0-only](LICENSE). For alternative commercial license, contact [Blur Labs](https://www.blurlabs.ai/) |
+| **RAM 2** | `blurlabs.models.RAM2` | 359M | [blog post](https://www.blurlabs.ai/ram2/)                                                                                          | [Hugging Face](https://huggingface.co/blurlabs/ram2) | [GPL-3.0-only](https://github.com/BlurLabsAI/blurlabs/blob/main/LICENSE). For alternative commercial license, contact [Blur Labs](https://www.blurlabs.ai/) |
 | RAM 1     | `deepinv.models.RAM`   | 36M | [ICLR'26 paper](https://proceedings.iclr.cc/paper_files/paper/2026/file/babb3447efd22f411ec90db3bbd38d01-Paper-Conference.pdf), [project page](https://matthieutrs.github.io/ram-page/) | [Hugging Face](https://huggingface.co/mterris/ram)  | [BSD-3-Clause](https://github.com/deepinv/deepinv/blob/main/LICENSE) |
 
 
 ## Installation
 
-Install the latest release directly from GitHub:
+Install the latest release from PyPI:
 
 ```bash
-python3 -m pip install "blurlabs @ git+https://github.com/BlurLabsAI/blurlabs.git"
+python3 -m pip install blurlabs
 ```
 
 For an editable source installation with the example dependencies:
@@ -71,7 +71,7 @@ with torch.no_grad():
 dinv.utils.plot([x, y, x_hat], ["Original", "Measurements", "RAM 2"])
 ```
 
-<p align="center"><img src="assets/examples/get-started.png" alt="RAM 2 quick-start deblurring example" width="80%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/BlurLabsAI/blurlabs/main/assets/examples/get-started.png" alt="RAM 2 quick-start deblurring example" width="80%"></p>
 
 Notes:
 
@@ -136,7 +136,7 @@ dinv.utils.plot(
 )
 ```
 
-<p align="center"><img src="assets/examples/deblurring.png" alt="Motion deblurring reconstruction" width="80%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/BlurLabsAI/blurlabs/main/assets/examples/deblurring.png" alt="Motion deblurring reconstruction" width="80%"></p>
 
 #### Satellite image denoising
 
@@ -169,7 +169,7 @@ dinv.utils.plot(
 )
 ```
 
-<p align="center"><img src="assets/examples/satellite-denoising.png" alt="Satellite denoising reconstruction" width="80%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/BlurLabsAI/blurlabs/main/assets/examples/satellite-denoising.png" alt="Satellite denoising reconstruction" width="80%"></p>
 
 #### Sparse-view tomography
 
@@ -203,7 +203,7 @@ dinv.utils.plot(
 )
 ```
 
-<p align="center"><img src="assets/examples/tomography.png" alt="Sparse-view tomography reconstruction" width="80%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/BlurLabsAI/blurlabs/main/assets/examples/tomography.png" alt="Sparse-view tomography reconstruction" width="80%"></p>
 
 #### Multicoil MRI
 
@@ -293,7 +293,7 @@ dinv.utils.plot(
 
 ```
 
-<p align="center"><img src="assets/examples/multicoil-mri.png" alt="Multicoil MRI reconstruction" width="80%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/BlurLabsAI/blurlabs/main/assets/examples/multicoil-mri.png" alt="Multicoil MRI reconstruction" width="80%"></p>
 
 ## Want help?
 
@@ -316,7 +316,7 @@ outside the training conditions:
 ### License
 
 RAM 2 and the original code in this repository are released under the
-[GNU General Public License v3.0 only](LICENSE). Any use, including commercial use, must comply with the GPL-3.0
+[GNU General Public License v3.0 only](https://github.com/BlurLabsAI/blurlabs/blob/main/LICENSE). Any use, including commercial use, must comply with the GPL-3.0
 terms. For alternative commercial licensing, please [contact Blur Labs](https://www.blurlabs.ai/).
 
 RAM 1 is a separate model distributed by DeepInverse under the

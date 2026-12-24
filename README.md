@@ -28,10 +28,10 @@ RAM 2 outperforms RAM on all imaging tasks, and per task, performs better than o
 
 ## Installation
 
-Install the latest release directly from GitHub:
+Install the latest release from PyPI:
 
 ```bash
-python3 -m pip install "blurlabs @ git+https://github.com/BlurLabsAI/blurlabs.git"
+python3 -m pip install blurlabs
 ```
 
 For an editable source installation with the example dependencies:
